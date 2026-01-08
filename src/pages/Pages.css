@@ -1,0 +1,128 @@
+/* Add to existing Pages.css */
+
+/* Features Page Updates */
+.page-intro {
+  font-size: 1.2rem;
+  color: #555;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 50px;
+  line-height: 1.6;
+}
+
+.features-overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin: 50px 0;
+}
+
+.feature-category {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: var(--shadow);
+  border-top: 4px solid var(--accent-blue);
+}
+
+.feature-category h3 {
+  color: var(--primary-blue);
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+}
+
+.feature-category ul {
+  list-style: none;
+  padding: 0;
+}
+
+.feature-category li {
+  padding: 10px 0;
+  color: #666;
+  border-bottom: 1px solid #f0f0f0;
+  position: relative;
+  padding-left: 25px;
+}
+
+.feature-category li:before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--accent-blue);
+  font-weight: bold;
+}
+
+.feature-category li:last-child {
+  border-bottom: none;
+}
+
+.feature-highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 60px;
+}
+
+.highlight-card {
+  background: linear-gradient(135deg, #f0f7ff, #e3f2fd);
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  border: 1px solid #c5d8ff;
+}
+
+.highlight-card h4 {
+  color: var(--primary-blue);
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.highlight-card p {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Pricing Page Improvements */
+.pricing-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.pricing-card .btn {
+  margin-top: auto;
+  width: 100%;
+}
+
+/* About Page Updates */
+.about-section {
+  text-align: left;
+}
+
+.about-section h3 {
+  color: var(--primary-blue);
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.about-section p {
+  text-align: left;
+  max-width: 100%;
+  margin: 0 0 20px 0;
+}
+
+/* Responsive Updates */
+@media (max-width: 768px) {
+  .features-overview {
+    grid-template-columns: 1fr;
+  }
+  
+  .feature-highlights {
+    grid-template-columns: 1fr;
+  }
+  
+  .about-section p {
+    text-align: left;
+  }
+}
